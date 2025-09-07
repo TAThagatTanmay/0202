@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RFID Based Attendance System</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="login-card">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <label for="username">Username:</label>
+      <input type="text" id="username" required>
+      
+      <label for="password">Password:</label>
+      <input type="password" id="password" required>
+      
+      <button type="submit">Login</button>
+    </form>
+    <p class="error" id="error"></p>
+  </div>
+  <div class="goto-nfc">
+    <a href="./nfc_id/index.html">Go to NFC Attendance Scanner</a>
+  </div>
+  <div class="goto-add">
+    <a href="./add/index.html">Create a schema</a>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
